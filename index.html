@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galactic Forgeworks</title>
+    <link rel="stylesheet" href="space.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- This input acts as the 'closed' state for all modals -->
+    <input type="radio" name="modal-control" id="modal-close" class="modal-trigger" checked/>
+
+    <!-- Animated Opening Screen -->
+    <div class="loader">
+        <div class="loader-gate-left"></div>
+        <div class="loader-logo"></div>
+        <div class="loader-gate-right"></div>
+    </div>
+
+    <!-- Frosted Glass Header -->
+    <header class="main-header">
+        <div class="logo">GALACTIC FORGEWORKS</div>
+        <nav class="main-nav">
+            <a href="#hero">Holonet</a>
+            <a href="#spaceships">Capital Ships</a>
+            <a href="#spacecraft">Starfighters</a>
+            <a href="#spacebikes">Speeders</a>
+            <a href="#future">Concepts</a>
+        </nav>
+        </header>    <main>
+        <!-- Section 1: Hero -->
+        <section id="hero" class="section">
+            <div class="hero-video-wrapper">
+                <video class="background-video" autoplay loop muted poster="">
+                    <source src="spacebg1.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="main-title">FORGING THE FRONTIER</h1>
+                <p class="subtitle">Engineering the vessels that define galactic dominance and exploration. Welcome to the future of interstellar travel.</p>
+            </div>
+        </section>
+    
+
+        <!-- Section 2: Spaceships (Capital Ships) -->
+        <section id="spaceships" class="section">
+            <div class="section-header">
+                <h2 class="section-title"><span>01</span>CAPITAL SHIPS</h2>
+                <p class="section-intro">Command-class vessels engineered for fleet command, deep space projection, and unwavering planetary defense.</p>
+            </div>
+            <div class="showcase-container">
+                <!-- Ship Card 1 -->
+                <div class="card-wrapper">
+                    <input type="radio" name="modal-control" id="ship-1" class="modal-trigger"/>
+                    <label for="ship-1" class="showcase-card-label">
+                        <div class="showcase-card">
+                            <div class="card-header"><h3>Dominator-Class Star Destroyer</h3><div class="status operational">Operational</div></div>
+                            <div class="card-body">
+                                <div class="spline-placeholder"><img src="generated-image (4).png" class="card-img" alt=""></div>
+                                <div class="card-details"><h4>Project Overview</h4><p>The pinnacle of our fleet, the Dominator-class serves as a mobile battle station. Its advanced shielding and heavy turbolasers ensure supremacy...</p><span class="expand-prompt">View Schematics</span></div>
+                            </div>
+                        </div>
+                    </label>
+                    <div class="modal-backdrop">
+                        <div class="modal-content">
+                            <label for="modal-close" class="modal-close-btn">&times;</label>
+                            <h2>Dominator-Class Star Destroyer</h2>
+                            <div class="modal-body">
+                                <div class="modal-gallery">
+                                    <img src="generated-image (9).png" alt="Engine" class="gallery-item"/>
+                                    <img src="generated-image (5).png" alt="Engine" class="gallery-item"/>
+                                    <img src="generated-image (6).png" alt="Bridge" class="gallery-item"/>
+                                    <img src="generated-image (7).png" alt="Bridge" class="gallery-item"/>
+                                </div>
+                                <div class="modal-info">
+                                    <h3>In-depth Overview</h3><p>With over 5,000 weapon emplacements and a hypermatter reactor core, the Dominator is capable of single-handedly executing planetary blockades. Its hangars can deploy a full wing of 72 starfighters.</p>
+                                    <h3>R&D Notes</h3><p>Ongoing research into miniaturized kyber-focused weaponry aims to increase firepower by 35% in the next iteration (Project Chimera). Focus is also on improving shield modulation against energy torpedoes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ship Card 2 -->
+                <div class="card-wrapper">
+                     <input type="radio" name="modal-control" id="ship-2" class="modal-trigger"/>
+                     <label for="ship-2" class="showcase-card-label">
+                        <div class="showcase-card">
+                            <div class="card-header"><h3>Vindicator-Class Heavy Cruiser</h3><div class="status prototype">Prototype</div></div>
+                            <div class="card-body">
+                                <div class="spline-placeholder"><img src="generated-image (12).png" class="card-img" alt=""></div>
+                                <div class="card-details"><h4>Project Overview</h4><p>A fast, versatile cruiser designed for rapid response and flanking maneuvers. Balances firepower with speed, making it a formidable fleet support vessel.</p><span class="expand-prompt">View Schematics</span></div>
+                            </div>
+                        </div>
+                    </label>
+                    <div class="modal-backdrop">
+                        <div class="modal-content">
+                            <label for="modal-close" class="modal-close-btn">&times;</label>
+                            <h2>Vindicator-Class Heavy Cruiser</h2>
+                            <div class="modal-body">
+                                <div class="modal-gallery">
+                                    <img src="generated-image (10).png" alt="Engine" class="gallery-item"/>
+                                    <img src="generated-image (11).png" alt="Engine" class="gallery-item"/>
+                                    <img src="generated-image (13).png" alt="Bridge" class="gallery-item"/>
+                                    <img src="generated-image (14).png" alt="Bridge" class="gallery-item"/>
+                                </div>
+                                <div class="modal-info">
+                                    <h3>In-depth Overview</h3><p>Designed for rapid-response and patrol duties, the Vindicator-Class Heavy Cruiser boasts a formidable array of 20 heavy turbolaser batteries and multiple ion cannon emplacements. Its advanced sensor array makes it an ideal command ship for smaller strike groups, and it carries a complement of two starfighter squadrons.</p> <h3>R&D Notes</h3><p>Development is focused on 'Project Sentinel,' which aims to upgrade the sensor package for system-wide threat detection. Additionally, research is being fast-tracked to enhance engine output, allowing the Vindicator to respond to multiple fleet engagements in a shorter time frame.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ship Card 3 -->
+                <div class="card-wrapper">
+                    <input type="radio" name="modal-control" id="ship-3" class="modal-trigger"/>
+                    <label for="ship-3" class="showcase-card-label">
+                       <div class="showcase-card">
+                           <div class="card-header"><h3>Leviathan-Class Carrier</h3><div class="status rd">R&D</div></div>
+                           <div class="card-body">
+                               <div class="spline-placeholder"><img src="generated-image (16).png" class="card-img" alt=""></div>
+                               <div class="card-details"><h4>Project Overview</h4><p>A mobile command center and starfighter deployment platform. The Leviathan can support extended operations deep in uncharted territory.</p><span class="expand-prompt">View Schematics</span></div>
+                           </div>
+                       </div>
+                   </label>
+                   <div class="modal-backdrop">
+                        <div class="modal-content">
+                            <label for="modal-close" class="modal-close-btn">&times;</label>
+                            <h2>Leviathan-Class Carrier</h2>
+                            <div class="modal-body">
+                                <div class="modal-gallery">
+                                    <img src="generated-image (15).png" alt="Engine" class="gallery-item"/>
+                                    <img src="generated-image (18).png" alt="Engine" class="gallery-item"/>
+                                    <img src="generated-image (17).png" alt="Bridge" class="gallery-item"/>
+                                    <img src="generated-image (19).png" alt="Bridge" class="gallery-item"/>
+                                </div>
+                                <div class="modal-info">
+                                    <h3>In-depth Overview</h3><p>A mobile fortress and starbase, the Leviathan-Class Carrier is the heart of any major naval fleet. It can carry and service over 400 starfighters, bombers, and support craft across its vast, multi-deck hangars. While lightly armed for its size, it features an experimental multi-layered shielding system powered by independent generators, making it exceptionally durable.</p> <h3>R&D Notes</h3><p>Current R&D is heavily invested in 'Project Overlord,' focusing on autonomous, high-speed launch and recovery systems to reduce fighter deployment time by 60%. Secondary research involves integrating capital-grade long-range sensor arrays to allow the carrier to coordinate entire battle sectors independently.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+               </div>
+
+               <!-- Ship Card 4 -->
+               <div class="card-wrapper">
+                    <input type="radio" name="modal-control" id="ship-4" class="modal-trigger"/>
+                    <label for="ship-4" class="showcase-card-label">
+                       <div class="showcase-card">
+                           <div class="card-header"><h3>Bastion-Class Dreadnought</h3><div class="status future">Future Concept</div></div>
+                           <div class="card-body">
+                               <div class="spline-placeholder"><img src="generated-image (21).png" class="card-img" alt=""></div>
+                               <div class="card-details"><h4>Project Overview</h4><p>A fortress in the void. Designed for planetary siege and defense of critical systems, its hull is composed of experimental neutronium alloys.</p><span class="expand-prompt">View Schematics</span></div>
+                           </div>
+                       </div>
+                   </label>
+                   <div class="modal-backdrop">
+                        <div class="modal-content">
+                            <label for="modal-close" class="modal-close-btn">&times;</label>
+                            <h2>Bastion-Class Dreadnought</h2>
+                            <div class="modal-body">
+                                <div class="modal-gallery">
+                                    <img src="generated-image (20).png" alt="Engine" class="gallery-item"/>
+                                    <img src="generated-image (22).png" alt="Engine" class="gallery-item"/>
+                                    <img src="generated-image (23).png" alt="Bridge" class="gallery-item"/>
+                                    <img src="generated-image (24).png" alt="Bridge" class="gallery-item"/>
+                                </div>
+                                <div class="modal-info">
+                                    <h3>In-depth Overview</h3><p>The Bastion-Class Dreadnought serves as the ultimate command center and frontline warship, designed to break enemy formations and absorb catastrophic levels of damage. It is defined by its axial super-laser and over 10,000 defensive batteries. Its entire frame is reinforced with neutronium-alloy plating, making it nearly impervious to conventional weapons.</p> <h3>R&D Notes</h3><p>'Project Aegis' is the primary R&D focus, attempting to develop a self-repairing armor matrix using integrated nanite swarms. Further research is underway to stabilize the main super-laser's power core, which could potentially double its effective range while reducing its recharge cycle by 20%.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+               </div>
+            </div>
+        
+
+        <!-- Section 3: Spacecraft (Starfighters) -->
+        <section id="spacecraft" class="section">
+            <div class="section-header">
+                <h2 class="section-title"><span>02</span>STARFIGHTERS</h2>
+                <p class="section-intro">High-performance interceptors and bombers designed for superior agility and surgical strike capability.</p>
+            </div>
+            <div class="scrolling-showcase">
+                <div class="scrolling-track">
+                     <!-- Original Cards -->
+                     <div class="showcase-card small"><div class="card-header"><h3>Fury Interceptor</h3><div class="status operational">Operational</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (44).png" alt="" class="card-img"></div><p>The apex of dogfighting technology. Its twin ion engines provide unmatched maneuverability.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Warden Heavy Bomber</h3><div class="status operational">Operational</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (52).png" alt="" class="card-img"></div><p>Delivers devastating payloads with precision. Equipped with proton torpedoes and ion bombs.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>T-85 Phantom</h3><div class="status prototype">Prototype</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (58).png" alt="" class="card-img"></div><p>A multi-role superiority fighter with advanced stealth capabilities for covert strikes.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Razor-class Gunship</h3><div class="status prototype">Prototype</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (62).png" alt="" class="card-img"></div><p>A heavily armed assault craft designed for atmospheric support and troop insertion.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Shadow Cloak Fighter</h3><div class="status rd">R&D</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (91).png" alt="" class="card-img"></div><p>Utilizes stygian crystal cloaking technology for complete invisibility to most sensors.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Stinger Light Interceptor</h3><div class="status rd">R&D</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (92).png" alt="" class="card-img"></div><p>Blindingly fast interceptor designed to hunt down and eliminate enemy bombers.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Nebula Scout</h3><div class="status future">Future Concept</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (93).png" alt="" class="card-img"></div><p>Long-range reconnaissance vessel with powerful sensors for deep space charting.</p></div></div>
+                     <!-- Duplicated Cards -->
+                     <div class="showcase-card small"><div class="card-header"><h3>Fury Interceptor</h3><div class="status operational">Operational</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (44).png" alt="" class="card-img"></div><p>The apex of dogfighting technology. Its twin ion engines provide unmatched maneuverability.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Warden Heavy Bomber</h3><div class="status operational">Operational</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (52).png" alt="" class="card-img"></div><p>Delivers devastating payloads with precision. Equipped with proton torpedoes and ion bombs.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>T-85 Phantom</h3><div class="status prototype">Prototype</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (58).png" alt="" class="card-img"></div><p>A multi-role superiority fighter with advanced stealth capabilities for covert strikes.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Razor-class Gunship</h3><div class="status prototype">Prototype</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (62).png" alt="" class="card-img"></div><p>A heavily armed assault craft designed for atmospheric support and troop insertion.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Shadow Cloak Fighter</h3><div class="status rd">R&D</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (91).png" alt="" class="card-img"></div><p>Utilizes stygian crystal cloaking technology for complete invisibility to most sensors.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Stinger Light Interceptor</h3><div class="status rd">R&D</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (92).png" alt="" class="card-img"></div><p>Blindingly fast interceptor designed to hunt down and eliminate enemy bombers.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Nebula Scout</h3><div class="status future">Future Concept</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (93).png" alt="" class="card-img"></div><p>Long-range reconnaissance vessel with powerful sensors for deep space charting.</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Spacebikes (Speeders) -->
+        <section id="spacebikes" class="section">
+            <div class="section-header">
+                <h2 class="section-title"><span>03</span>SPEEDERS</h2>
+                <p class="section-intro">High-speed atmospheric craft for patrol, reconnaissance, and rapid transit across diverse planetary terrains.</p>
+            </div>
+            <div class="scrolling-showcase">
+                <div class="scrolling-track">
+                     <!-- Original Cards -->
+                     <div class="showcase-card small"><div class="card-header"><h3>Javelin Speeder Bike</h3><div class="status operational">Operational</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (71).png" alt="" class="card-img"></div><p>An upgraded combat variant with forward-mounted blaster cannons and improved armor.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>74-Z Speeder Bike</h3><div class="status operational">Operational</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (68).png" alt="" class="card-img"></div><p>The standard for military reconnaissance. Known for extreme speed and agility in dense terrain.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>M-29 Landspeeder</h3><div class="status prototype">Prototype</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (72).png" alt="" class="card-img"></div><p>An armored, two-person landspeeder for urban patrol and security details.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Sandskimmer Skiff</h3><div class="status prototype">Prototype</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (75).png" alt="" class="card-img"></div><p>Designed for vast desert environments, featuring advanced dust filtration and cooling systems.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Nomad Scout Jumper</h3><div class="status rd">R&D</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (77).png" alt="" class="card-img"></div><p>A ruggedized speeder with enhanced vertical thrust for navigating extreme vertical terrains.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Tempest Urban Speeder</h3><div class="status rd">R&D</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (64).png" alt="" class="card-img"></div><p>A sleek, high-performance vehicle for navigating dense cityscapes with magnetic levitation.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Goliath Heavy Speeder</h3><div class="status future">Future Concept</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (66).png" alt="" class="card-img"></div><p>A heavy-duty transport and cargo speeder capable of hauling massive loads.</p></div></div>
+                     <!-- Duplicated Cards -->
+                     <div class="showcase-card small"><div class="card-header"><h3>Javelin Speeder Bike</h3><div class="status operational">Operational</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (71).png" alt="" class="card-img"></div><p>An upgraded combat variant with forward-mounted blaster cannons and improved armor.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>74-Z Speeder Bike</h3><div class="status operational">Operational</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (68).png" alt="" class="card-img"></div><p>The standard for military reconnaissance. Known for extreme speed and agility in dense terrain.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>M-29 Landspeeder</h3><div class="status prototype">Prototype</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (72).png" alt="" class="card-img"></div><p>An armored, two-person landspeeder for urban patrol and security details.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Sandskimmer Skiff</h3><div class="status prototype">Prototype</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (75).png" alt="" class="card-img"></div><p>Designed for vast desert environments, featuring advanced dust filtration and cooling systems.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Nomad Scout Jumper</h3><div class="status rd">R&D</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (77).png" alt="" class="card-img"></div><p>A ruggedized speeder with enhanced vertical thrust for navigating extreme vertical terrains.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Tempest Urban Speeder</h3><div class="status rd">R&D</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (64).png" alt="" class="card-img"></div><p>A sleek, high-performance vehicle for navigating dense cityscapes with magnetic levitation.</p></div></div>
+                     <div class="showcase-card small"><div class="card-header"><h3>Goliath Heavy Speeder</h3><div class="status future">Future Concept</div></div><div class="card-body"><div class="spline-placeholder"><img src="generated-image (66).png" alt="" class="card-img"></div><p>A heavy-duty transport and cargo speeder capable of hauling massive loads.</p></div></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 5: Future Concepts Slideshow -->
+        <section id="future" class="section">
+            <div class="section-header">
+                <h2 class="section-title"><span>04</span>FUTURE CONCEPTS</h2>
+                <p class="section-intro">A glimpse into our developmental pipeline, where bleeding-edge technology shapes the vessels of tomorrow.</p>
+            </div>
+            <div class="slideshow-container">
+                <div class="slideshow-track">
+                    <!-- Original Slides -->
+                    <div class="slide"><img src="generated-image (82).png" alt="Singularity Drive Testbed"/></div>
+                    <div class="slide"><img src="generated-image (79).png" alt="Aegis Shield Frigate"/></div>
+                    <div class="slide"><img src="generated-image (84).png" alt="Oracle Deep Space Explorer"/></div>
+                    <div class="slide"><img src="generated-image (86).png" alt="Nova Wing Starfighter"/></div>
+                    <div class="slide"><img src="generated-image (87).png" alt="Celestial Harvester"/></div>
+                    <div class="slide"><img src="generated-image (90).png" alt="Quantum Entanglement Communicator"/></div>
+                    <!-- Duplicated Slides for seamless loop -->
+                    <div class="slide"><img src="generated-image (82).png" alt="Aegis Shield Frigate"/></div>
+                    <div class="slide"><img src="generated-image (79).png" alt="Singularity Drive Testbed"/></div>
+                    <div class="slide"><img src="generated-image (84).png" alt="Oracle Deep Space Explorer"/></div>
+                    <div class="slide"><img src="generated-image (86).png" alt="Nova Wing Starfighter"/></div>
+                    <div class="slide"><img src="generated-image (87).png" alt="Celestial Harvester"/></div>
+                    <div class="slide"><img src="generated-image (90).png" alt="Quantum Entanglement Communicator"/></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" title="Twitter">
+                    <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+                <a href="#" title="Instagram">
+                    <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                </a>
+            </div>
+            <div class="footer-text">GALACTIC FORGEWORKS</div>
+            <div class="footer-subtext">Made by Aditya Reddy with <span class="heart">&hearts;</span> in India</div>
+        </div>
+    </footer> 
+
+</body>
+</html>
+
